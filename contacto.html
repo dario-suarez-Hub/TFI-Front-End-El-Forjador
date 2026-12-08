@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="./css/styles.css">
+    <title>El Forjador: Contacto</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Alegreya:ital,wght@0,400..900;1,400..900&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Special+Elite&display=swap" rel="stylesheet">
+</head>
+<body>
+    <header>
+        <a href="./index.html">
+            <img src="./images/logo_horizontal.png"
+            alt="logo horizontal de El Forjador">
+        </a>
+            
+        <p>
+            <span class="slogan_celeste">EBANISTERÍA</span>
+            <span class="slogan_blanco">ARTÍSTICA</span>
+            <span class="slogan_argento">Y ARGENTA</span>
+        </p>
+    </header>
+    <nav>
+        <section>
+            <ul class="lista_menu">
+                <li><a href="./index.html">Inicio</a></li>
+                <li><a href="./productos.html">Productos</a></li>
+                <li><a href="./carrito.html">Carrito de Compras
+                    <i class="fa-solid fa-cart-shopping"></i>
+                    <span id="contador-carrito">0</span>
+                    </a>
+                </li>
+                <li><a href="./sobre-nosotros.html">Conocenos</a></li>
+                <li><a href="./contacto.html">Contacto</a></li>
+            </ul>
+        </section>
+    </nav>
+    <main>
+        <h1 class="titulo">NUESTRO CONTACTO</h1>
+
+        <p class="presentacion">
+            ¿Querés consultar por una pieza del catálogo, pedir medidas especiales o coordinar una visita? Escribinos desde este formulario o acercate a la zona de calle Cucha Cucha y charlamos sobre tu proyecto.
+        </p>
+        
+        <section id="contacto">
+            <form action="https://formspree.io/f/xyewazkg" method="POST">
+            <label for="nombre">Nombre y Apellido:</label>
+            <input type="text" id="nombre" name="nombre" placeholder="Leonardo Quiñonez" required minlength="4" autocomplete="name">
+            
+            <label for="email">Correo Electrónico:</label>
+            <input type="email" id="email" name="email" placeholder="leonardoquinonez@protonmail.com" required autocomplete="email">
+            
+            <label for="form-mensaje">Mensaje:</label>
+            <textarea name="form-mensaje" id="form-mensaje" maxlength="200" required autocomplete="off"></textarea>
+            
+            <button type="reset" id="reset-formulario">Limpiar Datos</button>
+            <button type="submit" id="enviar-formulario">Enviar</button>
+
+            <p id="mensaje-validacion-formulario"></p>
+        </form>
+        </section>
+
+        <section id="ubicacion" class="mapa-contenedor">
+            <h2>NUESTRA UBICACIÓN</h2>
+            <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d290.2763303548097!2d-58.45858545420441!3d-34.601587582011135!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x95bcca0375fe6287%3A0x335804ef65664e30!2sCucha%20Cucha%2C%20Cdad.%20Aut%C3%B3noma%20de%20Buenos%20Aires!5e0!3m2!1ses-419!2sar!4v1795811929669!5m2!1ses-419!2sar" width="600" height="450" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="strict-origin-when-cross-origin"></iframe>
+        </section>
+        
+    </main>
+
+    <footer class="pie_logo">
+        <p>© El Forjador. Todos los derechos reservados</p>
+    </footer>
+
+    <script src="./js/script.js"></script>
+    
+</body>
+</html>

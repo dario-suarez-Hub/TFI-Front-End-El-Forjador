@@ -1,0 +1,152 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="./css/styles.css">
+    <title>El Forjador: Productos</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Alegreya:ital,wght@0,400..900;1,400..900&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Special+Elite&display=swap" rel="stylesheet">
+</head>
+<body>
+    <header>
+        <a href="./index.html">
+            <img src="./images/logo_horizontal.png"
+            alt="logo horizontal de El Forjador">
+        </a>
+            
+        <p>
+            <span class="slogan_celeste">EBANISTERÍA</span>
+            <span class="slogan_blanco">ARTÍSTICA</span>
+            <span class="slogan_argento">Y ARGENTA</span>
+        </p>
+    </header>
+    <nav>
+        <section>
+            <ul class="lista_menu">
+                <li><a href="./index.html">Inicio</a></li>
+                <li><a href="./productos.html">Productos</a></li>
+                <li><a href="./carrito.html">Carrito de Compras
+                    <i class="fa-solid fa-cart-shopping"></i>
+                    <span id="contador-carrito">0</span>
+                    </a>
+                </li>
+                <li><a href="./sobre-nosotros.html">Conocenos</a></li>
+                <li><a href="./contacto.html">Contacto</a></li>
+            </ul>
+        </section>
+    </nav>
+    <main>
+        <h1 class="titulo">NUESTROS PRODUCTOS</h1>
+
+        <section class="productos">
+
+            <article class="tarjeta">
+                <img src="./images/silla_gorriones.jfif"
+                alt="fotografia silla de comedor diseño de gorriones aves de nogal">
+
+                <h2>Silla de Comedor "Aves de Nogal"</h2>
+
+                <p>
+                    Silla ergonómica de nogal con tapicería celeste ilustrada con aves y ramas.
+                </p>
+
+                <p class="precio">$420.000</p>
+
+                <button class="boton-agregar" data-id="1">
+                    <i class="fa-solid fa-cart-shopping"></i>
+                    Agregar al Carrito
+                </button>
+                <div class="toast-mensaje-productos"></div>
+            </article>
+
+            <article class="tarjeta">
+                <img src="./images/sillon_venteveos.jfif"
+                alt="fotografia sillon diseño de venteveos">
+
+                <h2>Sillón Individual "Venteveo" en Nogal Escultórico</h2>
+
+                <p>
+                    Sillón escultórico de nogal tallado a mano con tapizado inspirado en el venteveo.
+                </p>
+
+                <p class="precio">$780.000</p>
+
+                <button class="boton-agregar" data-id="2">
+                    <i class="fa-solid fa-cart-shopping"></i>
+                    Agregar al Carrito
+                </button>
+                <div class="toast-mensaje-productos"></div>
+            </article>
+
+            <article class="tarjeta">
+                <img src="./images/sillon_3_plazas_horneros.jfif"
+                alt="fotografia sofa de 3 plazas diseño honeros en nogal">
+
+                <h2>Sofá de 3 Plazas en Nogal "Hornero"</h2>
+
+                <p>
+                    Sofá de nogal con almacenamiento integrado y tapicería inspirada en el hornero.
+                </p>
+
+                <p class="precio">$2.199.000</p>
+
+                <button class="boton-agregar" data-id="3">
+                    <i class="fa-solid fa-cart-shopping"></i>
+                    Agregar al Carrito
+                </button>
+                <div class="toast-mensaje-productos"></div>
+            </article>
+
+            <article class="tarjeta">
+                <img src="./images/mesa_auxiliar_cupula_dual.jfif"
+                alt="fotografia mesa auxiliar escultorica cupula dual"
+                >
+
+                <h2>Mesa Auxiliar Escultórica "Cúpula Dual"</h2>
+
+                <p>
+                    Mesa auxiliar de roble y cerezo con diseño geométrico y detalles celestes.
+                </p>
+
+                <p class="precio">$639.000</p>
+
+                <button class="boton-agregar" data-id="4">
+                    <i class="fa-solid fa-cart-shopping"></i>
+                    Agregar al Carrito
+                </button>
+                <div class="toast-mensaje-productos"></div>
+            </article>
+
+            <article class="tarjeta">
+                <img src="./images/mesa_ceibo_infinito.jfif"
+                alt="fotografia mesa de comedor infinity ceibo">
+
+                <h2>Mesa de Comedor "Infinity Ceibo"</h2>
+
+                <p>
+                    Mesa escultórica de nogal y roble con base infinita y relieves de ceibo.
+                </p>
+
+                <p class="precio">$1.039.000</p>
+
+                <button class="boton-agregar" data-id="5">
+                    <i class="fa-solid fa-cart-shopping"></i>
+                    Agregar al Carrito
+                </button>
+                <div class="toast-mensaje-productos"></div>
+            </article>
+
+        </section>
+
+    </main>
+
+    <footer class="pie_logo">
+        <p>© El Forjador. Todos los derechos reservados</p>
+    </footer>
+
+    <script src="./js/script.js"></script>
+
+</body>
+</html>

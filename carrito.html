@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="./css/styles.css">
+    <title>El Forjador: Carrito</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Alegreya:ital,wght@0,400..900;1,400..900&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Special+Elite&display=swap" rel="stylesheet">
+</head>
+<body>
+    <header>
+        <a href="./index.html">
+            <img src="./images/logo_horizontal.png"
+            alt="logo horizontal de El Forjador">
+        </a>
+            
+        <p>
+            <span class="slogan_celeste">EBANISTERÍA</span>
+            <span class="slogan_blanco">ARTÍSTICA</span>
+            <span class="slogan_argento">Y ARGENTA</span>
+        </p>
+    </header>
+    <nav>
+        <section>
+            <ul class="lista_menu">
+                <li><a href="./index.html">Inicio</a></li>
+                <li><a href="./productos.html">Productos</a></li>
+                <li><a href="./carrito.html">Carrito de Compras
+                    <i class="fa-solid fa-cart-shopping"></i>
+                    <span id="contador-carrito">0</span>
+                    </a>
+                </li>
+                <li><a href="./sobre-nosotros.html">Conocenos</a></li>
+                <li><a href="./contacto.html">Contacto</a></li>
+            </ul>
+        </section>
+    </nav>
+    <main>
+        <h1 class="titulo">CARRITO DE COMPRAS</h1>
+
+        <section id="carrito">
+            <h2>Productos En El Carrito</h2>
+            <ul id="lista-carrito"></ul>
+            <p id="total-carrito">Total: $0</p>
+            <button id="vaciar-carrito" type="button">Vaciar Tu Carrito</button>
+            <button id="finalizar-compra" type="button">Finalizar Compra</button>
+        </section>
+
+        <p id="mensaje-compra"></p>
+        
+    </main>
+
+    <footer class="pie_logo">
+        <p>© El Forjador. Todos los derechos reservados</p>
+    </footer>
+
+    <script src="./js/script.js"></script>
+    
+</body>
+
+</html>
